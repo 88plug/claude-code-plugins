@@ -348,7 +348,7 @@
       }
     },
     "drift-detector": {
-      "sha": "6dcc1d0b28771f02633394915d401053950140ba",
+      "sha": "41f3864bbc2e5c13434698f7a99715f3ed584183",
       "components": {
         "commands": [
           {

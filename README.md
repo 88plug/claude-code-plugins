@@ -191,7 +191,7 @@ grok plugin install trigger-my-training@88plug --trust
 ```
 
 ### [drift-detector](https://github.com/88plug/drift-detector)
-[`v2026.12.45`](https://github.com/88plug/drift-detector/commit/6dcc1d0b2877 "commit 6dcc1d0") · MCP server · 1 skill · 6 commands
+[`v2026.12.46`](https://github.com/88plug/drift-detector/commit/41f3864bbc2e "commit 41f3864") · MCP server · 1 skill · 6 commands
 
 Detects when Claude drifts away from your active output contract (a terse persona, hard formatting/length rules, an in-character voice) and quietly steers it back.
 
