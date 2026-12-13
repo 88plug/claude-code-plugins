@@ -144,7 +144,7 @@
         "reasoning"
       ],
       "homepage": "https://github.com/88plug/scientific-method",
-      "version": "2026.7.32"
+      "version": "2026.12.33"
     },
     {
       "name": "drive-remote-terminal",
@@ -184,7 +184,7 @@
         "multi-agent"
       ],
       "homepage": "https://github.com/88plug/project-prospector",
-      "version": "2026.7.26"
+      "version": "2026.12.27"
     },
     {
       "name": "screen-mcp",
@@ -307,7 +307,7 @@
         "persona"
       ],
       "homepage": "https://github.com/88plug/drift-detector",
-      "version": "2026.10.44"
+      "version": "2026.12.45"
     },
     {
       "name": "trigger-my-training",

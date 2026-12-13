@@ -124,7 +124,7 @@ grok plugin install caveman-plus@88plug --trust
 ## Investigation & recovery
 
 ### [scientific-method](https://github.com/88plug/scientific-method)
-[`v2026.7.32`](https://github.com/88plug/scientific-method/commit/9630fad77a3e "commit 9630fad") · 1 skill · 7 commands · 5 agents · hooks
+[`v2026.12.33`](https://github.com/88plug/scientific-method/commit/87aa5b61a21a "commit 87aa5b6") · 1 skill · 7 commands · 5 agents · hooks
 
 Falsification-first investigation workflow: convert every assertion into a labeled falsifiable hypothesis, predict before measuring, run controlled experiments, verify…
 
@@ -191,7 +191,7 @@ grok plugin install trigger-my-training@88plug --trust
 ```
 
 ### [drift-detector](https://github.com/88plug/drift-detector)
-[`v2026.10.44`](https://github.com/88plug/drift-detector/commit/5b047d606e6f "commit 5b047d6") · MCP server · 1 skill · 6 commands
+[`v2026.12.45`](https://github.com/88plug/drift-detector/commit/6dcc1d0b2877 "commit 6dcc1d0") · MCP server · 1 skill · 6 commands
 
 Detects when Claude drifts away from your active output contract (a terse persona, hard formatting/length rules, an in-character voice) and quietly steers it back.
 
@@ -221,7 +221,7 @@ grok plugin install addlightness@88plug --trust
 ## Discovery & remote work
 
 ### [project-prospector](https://github.com/88plug/project-prospector)
-[`v2026.7.26`](https://github.com/88plug/project-prospector/commit/311b862246fe "commit 311b862") · 1 skill
+[`v2026.12.27`](https://github.com/88plug/project-prospector/commit/32b6890784bb "commit 32b6890") · 1 skill
 
 Discover, catalog, and rank everything you've built or sketched on a machine via a two-pass parallel read-only sweep: a clustered project catalog plus blind-spot agents…
 

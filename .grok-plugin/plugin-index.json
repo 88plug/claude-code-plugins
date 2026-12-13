@@ -348,7 +348,7 @@
       }
     },
     "drift-detector": {
-      "sha": "5b047d606e6f59099ba52b489b3f056aead2379d",
+      "sha": "6dcc1d0b28771f02633394915d401053950140ba",
       "components": {
         "commands": [
           {
@@ -510,12 +510,12 @@
       }
     },
     "project-prospector": {
-      "sha": "311b862246feff75390ed54923816032e443e180",
+      "sha": "32b6890784bbe92ad59760cdc5f28de4cf4cb88e",
       "components": {
         "skills": [
           {
             "name": "project-prospector",
-            "description": "Discover, catalog, and rank everything a person has built or sketched on a machine by fanning out parallel read-only in…"
+            "description": "Survey, inventory and rank the user own projects and repos. Triggers: what have I built, what should I work on, project…"
           }
         ]
       }
@@ -544,7 +544,7 @@
       }
     },
     "scientific-method": {
-      "sha": "9630fad77a3e014b83c614a74bd4731298ca10a2",
+      "sha": "87aa5b61a21a311790804915f5c2ce151a762197",
       "components": {
         "agents": [
           {
@@ -607,7 +607,7 @@
         "skills": [
           {
             "name": "scientific-method",
-            "description": "Use this skill whenever someone doubts a number, demands rigorous proof of a cause, or wants something invented and pro…"
+            "description": "Scientific method: verify any number, benchmark, ceiling or root cause instead of trusting it. Triggers: prove it, vali…"
           }
         ]
       }

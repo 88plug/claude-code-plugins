@@ -210,7 +210,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/88plug/scientific-method.git",
-        "sha": "9630fad77a3e014b83c614a74bd4731298ca10a2"
+        "sha": "87aa5b61a21a311790804915f5c2ce151a762197"
       },
       "homepage": "https://github.com/88plug/scientific-method",
       "keywords": [
@@ -271,7 +271,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/88plug/project-prospector.git",
-        "sha": "311b862246feff75390ed54923816032e443e180"
+        "sha": "32b6890784bbe92ad59760cdc5f28de4cf4cb88e"
       },
       "homepage": "https://github.com/88plug/project-prospector",
       "keywords": [
@@ -473,7 +473,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/88plug/drift-detector.git",
-        "sha": "5b047d606e6f59099ba52b489b3f056aead2379d"
+        "sha": "6dcc1d0b28771f02633394915d401053950140ba"
       },
       "homepage": "https://github.com/88plug/drift-detector",
       "keywords": [
