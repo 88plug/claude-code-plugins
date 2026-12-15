@@ -25,7 +25,7 @@
         "usage-policy"
       ],
       "homepage": "https://github.com/88plug/recover-from-false-positive",
-      "version": "2026.7.35"
+      "version": "2026.12.36"
     },
     {
       "name": "amnesia",
@@ -307,7 +307,7 @@
         "persona"
       ],
       "homepage": "https://github.com/88plug/drift-detector",
-      "version": "2026.12.46"
+      "version": "2026.12.47"
     },
     {
       "name": "trigger-my-training",

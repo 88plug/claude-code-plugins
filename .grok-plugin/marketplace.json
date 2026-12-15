@@ -15,7 +15,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/88plug/recover-from-false-positive.git",
-        "sha": "0c40c8e2489241ef0c0992834c8eb10b4505681d"
+        "sha": "532af689f4f487cdead0f9d339ccc3692a60162c"
       },
       "homepage": "https://github.com/88plug/recover-from-false-positive",
       "keywords": [
@@ -473,7 +473,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/88plug/drift-detector.git",
-        "sha": "41f3864bbc2e5c13434698f7a99715f3ed584183"
+        "sha": "8c47bb0541cb0c5360dbea0bf99076b254255530"
       },
       "homepage": "https://github.com/88plug/drift-detector",
       "keywords": [

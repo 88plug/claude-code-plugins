@@ -137,7 +137,7 @@ grok plugin install scientific-method@88plug --trust
 ```
 
 ### [recover-from-false-positive](https://github.com/88plug/recover-from-false-positive)
-[`v2026.7.35`](https://github.com/88plug/recover-from-false-positive/commit/0c40c8e24892 "commit 0c40c8e") · 1 skill · hooks
+[`v2026.12.36`](https://github.com/88plug/recover-from-false-positive/commit/532af689f4f4 "commit 532af68") · 1 skill · hooks
 
 Recover Claude Code sessions after an Anthropic API output-classifier false positive (the "cyber-related safeguards" / "appears to violate our Usage Policy" hard failure).
 
@@ -191,7 +191,7 @@ grok plugin install trigger-my-training@88plug --trust
 ```
 
 ### [drift-detector](https://github.com/88plug/drift-detector)
-[`v2026.12.46`](https://github.com/88plug/drift-detector/commit/41f3864bbc2e "commit 41f3864") · MCP server · 1 skill · 6 commands
+[`v2026.12.47`](https://github.com/88plug/drift-detector/commit/8c47bb0541cb "commit 8c47bb0") · MCP server · 1 skill · 6 commands
 
 Detects when Claude drifts away from your active output contract (a terse persona, hard formatting/length rules, an in-character voice) and quietly steers it back.
 
