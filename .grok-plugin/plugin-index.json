@@ -348,12 +348,12 @@
       }
     },
     "drift-detector": {
-      "sha": "8c47bb0541cb0c5360dbea0bf99076b254255530",
+      "sha": "8ae864e30b8f48c12586aabe65206836c3819582",
       "components": {
         "commands": [
           {
             "name": "calibrate",
-            "description": "Analyse drift history and update this project's CLAUDE.md with data-driven anti-drift guidance"
+            "description": "Show this session's drift rollup from the database. Does not edit project files."
           },
           {
             "name": "debug",
@@ -377,6 +377,9 @@
           }
         ],
         "hooks": [
+          {
+            "name": "PostToolUse"
+          },
           {
             "name": "SessionStart"
           },

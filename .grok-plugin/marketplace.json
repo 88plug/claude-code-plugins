@@ -473,7 +473,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/88plug/drift-detector.git",
-        "sha": "8c47bb0541cb0c5360dbea0bf99076b254255530"
+        "sha": "8ae864e30b8f48c12586aabe65206836c3819582"
       },
       "homepage": "https://github.com/88plug/drift-detector",
       "keywords": [
