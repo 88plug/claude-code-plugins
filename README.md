@@ -94,7 +94,7 @@ grok plugin install amnesia@88plug --trust
 ```
 
 ### [total-recall](https://github.com/88plug/total-recall)
-[`v2026.12.191`](https://github.com/88plug/total-recall/commit/713b2a1aaa8f "commit 713b2a1") · MCP server · 3 skills · 15 commands · hooks
+[`v2026.12.192`](https://github.com/88plug/total-recall/commit/e416812785f5 "commit e416812") · MCP server · 3 skills · 15 commands · hooks
 
 Cross-session, cross-CLI memory for AI coding assistants.
 
