@@ -398,7 +398,7 @@ grok plugin install os-control-mcp@88plug --trust
 ## Package versions MCP
 
 ### [use-latest-version](https://github.com/88plug/use-latest-version-mcp)
-[`v2026.9.42`](https://github.com/88plug/use-latest-version-mcp/commit/02a3503d5cc0 "commit 02a3503") · MCP server
+[`v2026.9.42`](https://github.com/88plug/use-latest-version-mcp/commit/02a3503d5cc0 "commit 02a3503")
 
 Stop suggesting stale package versions from training data.
 
